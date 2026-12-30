@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/Editor/AssamFolderJumperWindow.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Defines/AIBehaviorSO.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Directors/GameDirector.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentConditionEvaluator.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentEffectExecutor.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/BulletCalculator.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/DodgeLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_IsActionTransitionLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GizmoDrawer.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GroundAABBRuler.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GuardLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/HandleAttackLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/JumpLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/RefreshLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ScopeLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ShootingLogic.cs" root0="SKIP_HIGHLIGHTING" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="9.990360377575857E-43" />
+      <entry key="MS500" value="1.236122291302575E-8" />
+      <entry key="S2" value="0.03898498818652222" />
+      <entry key="S5" value="1.0393082839065289" />
+      <entry key="S10" value="3.421842787459525" />
+      <entry key="S30" value="7.841965434486218" />
+      <entry key="S60" value="9.69203557497188" />
+      <entry key="M2" value="10.782052255389955" />
+      <entry key="M5" value="11.510956730913708" />
+      <entry key="M10" value="12.72733461516369" />
+      <entry key="M15" value="16.08470510240289" />
+      <entry key="M30" value="31.423682950390628" />
+      <entry key="H1" value="55.318886634292966" />
+      <entry key="H2" value="77.80363896061513" />
+      <entry key="H4" value="93.66990940052315" />
+      <entry key="D1" value="110.24107367904561" />
+      <entry key="W1" value="113.45299150681834" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0000000000010565" />
+      <entry key="M5" value="1.0000238802321029" />
+      <entry key="M10" value="1.0080328866484078" />
+      <entry key="M15" value="1.0584655155742002" />
+      <entry key="M30" value="1.4759581934074497" />
+      <entry key="H1" value="2.5463924007551197" />
+      <entry key="H2" value="3.9662535226467823" />
+      <entry key="H4" value="5.189186364603171" />
+      <entry key="D1" value="6.645665231124804" />
+      <entry key="W1" value="6.947904591437169" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.6058682490579517E-38" />
+      <entry key="MS500" value="3.911810684763631E-8" />
+      <entry key="S2" value="0.05033813510895801" />
+      <entry key="S5" value="1.1996326514279594" />
+      <entry key="S10" value="3.8184368263676314" />
+      <entry key="S30" value="8.574827828669731" />
+      <entry key="S60" value="10.54781591042333" />
+      <entry key="M2" value="11.707054800964059" />
+      <entry key="M5" value="12.480254735517624" />
+      <entry key="M10" value="13.719562850551203" />
+      <entry key="M15" value="17.13147733495305" />
+      <entry key="M30" value="32.890056653561736" />
+      <entry key="H1" value="57.85675257104456" />
+      <entry key="H2" value="81.76356017493161" />
+      <entry key="H4" value="98.8551241423099" />
+      <entry key="D1" value="116.88592699395727" />
+      <entry key="W1" value="120.40077580479453" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O86vpx3canvgbG4pbZ13SN4rM2" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "rider.solution.caches.last.open.build": "RD-263.9005.134",
+    "rider.solution.caches.last.open.time": "1798589175478",
+    "settings.editor.selected.configurable": "editor.preferences.tabs"
+  }
+}]]></component>
+  <component name="RunManager" selected="Unity エディターにアタッチ.Unity エディターにアタッチ">
+    <configuration name="ユニットテスト (バッチモード)" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.25f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath &quot;C:\Users\kanapi\Works\Unity\2D Action Test&quot; -testResults Logs/results.xml -logFile Logs/Editor.log -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\kanapi\Works\Unity\2D Action Test" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unity の起動" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.25f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-projectPath &quot;C:\Users\kanapi\Works\Unity\2D Action Test&quot; -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="C:\Users\kanapi\Works\Unity\2D Action Test" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="ENV_FILE_PATHS" value="" />
+      <option name="REDIRECT_INPUT_PATH" value="" />
+      <option name="MIXED_MODE_DEBUG" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Unity エディターにアタッチ" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost" useMixedMode="false">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="coreClr" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <method v="2" />
+    </configuration>
+    <configuration name="アタッチ先" type="UnityDevicePlayer" factoryName="UnityAttachToDevicePlayer">
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="デフォルトタスク">
+      <changelist id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="" />
+      <created>1798513081166</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798513081166</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
+  <component name="UnityProjectDiscoverer">
+    <option name="hasUnityReference" value="true" />
+    <option name="unityProject" value="true" />
+    <option name="unityProjectFolder" value="true" />
+  </component>
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

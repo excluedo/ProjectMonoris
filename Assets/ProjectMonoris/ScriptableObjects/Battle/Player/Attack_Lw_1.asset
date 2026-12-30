@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ef693e6e2c31d4d83039f4fc8b98f3, type: 3}
+  m_Name: Attack_Lw_1
+  m_EditorClassIdentifier: 
+  ownerCharacter: {fileID: 247533039755858543, guid: 63f43ef28feff4240bfb017694dd60f9, type: 3}
+  "timeline\u6F14\u51FA": {fileID: 11400000, guid: 8a28c111f2a1bdf48892cc2412749ac9, type: 2}
+  attackName: AttackLw_1
+  isAerialAttack: 0
+  cancelableFrame: 9
+  specialGaugeGain: 2
+  canLauncherChase: 0
+  chaseForce: 0
+  canPassThroughEnemies: 0
+  passThroughStartFrame: 0
+  passThroughEndFrame: 0
+  enableInvincibility: 0
+  invStartFrame: 0
+  invEndFrame: 0
+  derivations:
+  - reserveType: 1
+    directionCondition: 0
+    nextAttack: {fileID: 11400000, guid: 09af0284db5611d498181cb2c9720e9f, type: 2}
+  - reserveType: 1
+    directionCondition: 4
+    nextAttack: {fileID: 11400000, guid: 49153c51b86523d4fba5048568ee1f41, type: 2}
+  - reserveType: 1
+    directionCondition: 3
+    nextAttack: {fileID: 11400000, guid: 27cbfa2c4e446cd4d868c8605502e3eb, type: 2}

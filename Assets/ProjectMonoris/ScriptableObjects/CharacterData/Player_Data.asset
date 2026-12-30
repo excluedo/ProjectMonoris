@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f77ba3b7673faf246974e2cab1a4b555, type: 3}
+  m_Name: Player_Data
+  m_EditorClassIdentifier: 
+  id: 1
+  charaName: "\u30D7\u30EC\u30A4\u30E4\u30FC"
+  isAI: 0
+  team: 0
+  targetTeams: 0100000002000000
+  demandTotalBullets: 100
+  prefab: {fileID: 247533039755858543, guid: 63f43ef28feff4240bfb017694dd60f9, type: 3}
+  icon: {fileID: 0}
+  profile: "\u30D7\u30EC\u30A4\u30E4\u30FC\u30AA\u30D6\u30B8\u30A7\u30AF\u30C8\u3067\u3059\u3002"

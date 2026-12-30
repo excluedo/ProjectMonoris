@@ -1,0 +1,163 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 64f8f19daaaef954f87786772c37b458, type: 3}
+  m_Name: '@MainPlayerStats'
+  m_EditorClassIdentifier: 
+  brakeAttackMoveEnd: 0.25
+  baseParam:
+    maxHP: 10000
+    STR: 0
+    AGI: 0
+    DEX: 0
+    INT: 0
+    VIT: 0
+    LUK: 0
+    maxStamina: 0
+    maxSpecialGauge: 0
+    maxGuardGauge: 0
+    maxAngerGauge: 0
+    stunResistMult: 0
+    dizzyResistMult: 0
+    sleepResistMult: 0
+    paralyzeResistMult: 0
+    poisonResistMult: 0
+    burnResistMult: 0
+    ailmentWindDownFrames: 0
+    scopeSeupFrames: 12
+    scopeWindDownFrames: 6
+    aimSensibility: 12
+    canQuickAimTurn: 1
+    endurance: 0
+    coolOffAnger: 0
+    staminaConsumptionMult: 0
+    staminaRecovery: 0
+    staminaRecovery_atAngry: 0
+    dizzyRecovery: 0
+    hasBreakGauge: 1
+    healBrakeGaugeMultOneFrame: 0.1
+    brokenEnterHPMult: 0.1
+    brokenDuration: 30
+    justGuardBrokenAdvantage: 0
+  dodgePref:
+    totalDodgeFrames: 15
+    dodgeCancellableFrame: 3
+    canJumpCancelFrame: 3
+    invincibilityEndFrame: 13
+    dodgePower: 15
+    dodgeVerticalPower: 0
+    dodgeFrictionStartFrame: 3
+    dodgeBrakeStartFrame: 10
+    canDashAttackFrames: 6
+    dodgeFrictionalForce: 0.1
+    dodgeBrakingForce: 0.8
+    dodgeCooldownFrames: 25
+    brakeDodgeEnd: 0.26
+    corneringExternalForce: 0.5
+    dodgeWindDownFrames: 0
+  dashPref:
+    maxDashSpeed: 10
+    turningFriction: 0.5
+    dashEndCountFrame: 15
+  scopingDodgePref:
+    totalDodgeFrames: 15
+    dodgeCancellableFrame: 3
+    canJumpCancelFrame: 3
+    invincibilityEndFrame: 13
+    dodgePower: 12
+    dodgeVerticalPower: 0
+    dodgeFrictionStartFrame: 3
+    dodgeBrakeStartFrame: 8
+    canDashAttackFrames: 0
+    dodgeFrictionalForce: 0.1
+    dodgeBrakingForce: 0.8
+    dodgeCooldownFrames: 25
+    brakeDodgeEnd: 0.26
+    corneringExternalForce: 0.5
+    dodgeWindDownFrames: 0
+  jumpPref:
+    jumpMomentumFrames: 4
+    jumpForce: 12
+    jumpKnockUpForce: 6
+    maxJumpHeight: 2.6
+    minJumpHeight: 0.3
+    jumpEndGravity: 0.8
+    risingGravityMult: 0.4
+    maxJumpCount: 2
+    coyoteTimeFrames: 4
+  LandingPref:
+    NearGroundDistance: 0.6
+    fearlessVelocity: 25
+    terryfyingVelocity: 35
+    painfulVelocity: 45
+    toDeadVelocity: 60
+    smartLandingFrames: 1
+    stableLandingFrames: 3
+    painfulLandingFrames: 10
+    MiraculousLandingFrames: 30
+    hollyShitLandingFrames: 120
+  StandUpPref:
+    smartStandUpFrames: 4
+    stableStandUpFrames: 8
+    painfulStandUpFrames: 20
+    miraculousStandUpFrames: 100
+    hollyShitStandUpFrames: 480
+    smartCanNotMoveFrames: 0
+    stableCanNotMoveFrames: 2
+    painfulCanNotMoveFrames: 5
+    miraculousCanNotMoveFrames: 15
+    hollyShitCanNotMoveFrames: 60
+  guardData: {fileID: 0}
+  parryPrefs: []
+  movingPref:
+    footWidth: 0.4
+    admitGroundDist: 0.3
+    maxMoveSpeed: 6
+    moveLerp: 0.6
+    fliction: 0.4
+    turningFliction: 0.5
+    landingFliction: 0.6
+    slopeBonusRate: 1
+    normalChangeLerp: 0.8
+    jumpingMoveLerp: 0.8
+    jumpingFliction: 0.8
+    chargingHolizontaMoveMult: 0
+    chargingVerticaMoveMult: 0
+    floatingVerticalMoveMult: 0.2
+  gravityPref:
+    risingGravity: 40
+    fallingGravity: 50
+    OriginalGravity: 1
+    knockDawningGravityMult: 0.65
+    knockUppingGravityMult: 0.8
+    knockUpApexGravityMult: 0.06
+    knockUpApexVelocityY: 0.8
+    aerialFreezeFrames: 12
+    chargingGravityMult: 0.01
+  battlePref:
+    inputThreshold: 0.5
+    chargeStartFrames: 5
+    chargeThresholdFrames: 20
+    chargedHoldingFrames: 120
+    normalMass: 1
+    attackingMass: 2
+    strongMoveMult: 1.36
+    defaultMoveMult: 1
+    weakMoveMult: 0.5
+    strongKnockMult: 1.2
+    weakKnockMult: 0.5
+    reservationHoldingFrames: 10
+    hitFlashColor: {r: 1, g: 0.5851076, b: 0.39757407, a: 0}
+  sumoPref:
+    sumoForceMult: 1
+    primaryDistance: 2
+    primarySlipMult: 0.5
+    attackingMaxPushSpeed: 2

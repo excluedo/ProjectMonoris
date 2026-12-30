@@ -1,0 +1,181 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2866886617626222662
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8904508805137993391}
+  - component: {fileID: 7737250780814462253}
+  - component: {fileID: 766179438121451566}
+  m_Layer: 0
+  m_Name: GameDirector
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8904508805137993391
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2866886617626222662}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.0110946, y: 0.008538278, z: -0.08597229}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 6445576006802162506}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7737250780814462253
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2866886617626222662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 79f34f6c08d53ae4f860f73bf74b914c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentAttackStudioPlayer: {fileID: 0}
+  currentAttackStudioEnemy: {fileID: 0}
+  charaCatalog: {fileID: 11400000, guid: 398c45a8fc4c0254696dd4ed094e5507, type: 2}
+  playerLayer:
+    serializedVersion: 2
+    m_Bits: 512
+  playerHitBoxLayer:
+    serializedVersion: 2
+    m_Bits: 128
+  enemyLayer:
+    serializedVersion: 2
+    m_Bits: 1024
+  enemyHitBoxLayer:
+    serializedVersion: 2
+    m_Bits: 4096
+  playerPlacementLayer:
+    serializedVersion: 2
+    m_Bits: 131072
+  playerPlacementHitBoxLayer:
+    serializedVersion: 2
+    m_Bits: 131072
+  enemyPlacementLayer:
+    serializedVersion: 2
+    m_Bits: 262144
+  enemyPlacementHitBoxLayer:
+    serializedVersion: 2
+    m_Bits: 262144
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 1048576
+  battleUIPref: {fileID: 11400000, guid: e4a92d3b225fdcd448d95212a704c3dd, type: 2}
+  comboText: {fileID: 0}
+  logicalDPSText: {fileID: 0}
+  physicalDPSText: {fileID: 0}
+  debugText: {fileID: 0}
+  chargeStockIcons:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  specialGaugeImage: {fileID: 0}
+  attackPoint: {fileID: 0}
+  knockbackTime_Minimal: 2
+  knockbackTime_Short: 4
+  knockbackTime_Medium: 8
+  knockbackTime_Long: 16
+  knockbackTime_Extreme: 24
+  baseHitStop: 4
+  baseShakeIntensity: 0.36
+  baseShakeDuration: 9
+  baseFlashDuration: 6
+  isSpecialReserved: 0
+  framePerSec: 0.016666668
+  attackStudioSceneName: 
+  ActiveCharacterList: []
+  StaticWallList: []
+  currentTotalFrame: 0
+--- !u!114 &766179438121451566
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2866886617626222662}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_NotificationBehavior: 0
+  m_UIInputModule: {fileID: 0}
+  m_DeviceLostEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_DeviceRegainedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ControlsChangedEvent:
+    m_PersistentCalls:
+      m_Calls: []
+  m_ActionEvents: []
+  m_NeverAutoSwitchControlSchemes: 0
+  m_DefaultControlScheme: 
+  m_DefaultActionMap: Player
+  m_SplitScreenIndex: -1
+  m_Camera: {fileID: 0}
+--- !u!1 &5881163811920727656
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 6445576006802162506}
+  - component: {fileID: 4844998889044998992}
+  m_Layer: 0
+  m_Name: EnvironmentBrewer
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &6445576006802162506
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5881163811920727656}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 8904508805137993391}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4844998889044998992
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5881163811920727656}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1c51cc8daef88f94daa797bd1ccb954e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  groundLayer:
+    serializedVersion: 2
+    m_Bits: 1048576

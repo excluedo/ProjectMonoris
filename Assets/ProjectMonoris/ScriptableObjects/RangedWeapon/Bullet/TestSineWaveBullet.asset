@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd5994117fe594c41b928f04cafe602c, type: 3}
+  m_Name: TestSineWaveBullet
+  m_EditorClassIdentifier: 
+  bulletId: bullet_gatling_01
+  bulletName: BulletName
+  bulletSprite: {fileID: 0}
+  boxSize: 0.2
+  segmentCount: 1
+  maxOnScreenBullets: 30
+  fireRateFrames: 0
+  isLongLazer: 0
+  canDestroy: 1
+  trajectoryType: 3
+  bulletSpeedMult: 1
+  acceleration: 0
+  maxSpeed: 40
+  velocityMode: 1
+  searchTargetPerFrames: 5
+  searchTargetCount: 60
+  rotateAimDegPerFrame: 5
+  turningFriction: 0.9
+  turningStop: 0
+  gravityScale: 1
+  waveAmplitude: 0.5
+  waveFrequency: 60
+  lifeTimeFrames: 180
+  hitRadius: 0.3
+  penetrationCount: 3
+  bounceCount: 2
+  bounceBounciness_X: 0.8
+  bounceBounciness_Y: 0.8
+  createVanishingPrefab: {fileID: 0}
+  damageMult: 1
+  criticalMult: 1
+  knockbackType: 0
+  isExprosive: 0
+  explosionRadius: 1.5
+  hitStopFrames: 4
+  hitVFXPrefab: {fileID: 0}
+  terrainHitVFXPrefab: {fileID: 0}
+  vanishVFXPrefab: {fileID: 0}
+  hitSE: {fileID: 0}
+  bounceSE: {fileID: 0}
+  vanishSE: {fileID: 0}

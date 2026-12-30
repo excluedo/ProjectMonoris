@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ef693e6e2c31d4d83039f4fc8b98f3, type: 3}
+  m_Name: AttackAir_Lw
+  m_EditorClassIdentifier: 
+  ownerCharacter: {fileID: 247533039755858543, guid: 63f43ef28feff4240bfb017694dd60f9, type: 3}
+  "timeline\u6F14\u51FA": {fileID: 11400000, guid: f0cb7c6bc406f6642b58df1eacaa61a2, type: 2}
+  attackName: AttackAirLw
+  isAerialAttack: 1
+  enableGroundImpact: 1
+  groundImpact: {fileID: 11400000, guid: f16ee4fe62be2ad4ba4eca5a7941564d, type: 2}
+  enableGroundBounce: 1
+  bounceUpwardForce: 15
+  cancelableFrame: 52
+  totalDamage: 8
+  DPS: 9.230769
+  totalGaugeGain: 8
+  canLauncherChase: 0
+  chaseForce: 0
+  canPassThroughEnemies: 0
+  passThroughStartFrame: 0
+  passThroughEndFrame: 0
+  enableInvincibility: 0
+  invStartFrame: 0
+  invEndFrame: 0
+  derivations:
+  - reserveType: 1
+    directionCondition: 0
+    nextAttack: {fileID: 11400000, guid: 51d657932ca4a8f42a19d3e5096f0702, type: 2}
+  - reserveType: 1
+    directionCondition: 3
+    nextAttack: {fileID: 11400000, guid: 41f417e017c57174a926d4c0cb740d7d, type: 2}

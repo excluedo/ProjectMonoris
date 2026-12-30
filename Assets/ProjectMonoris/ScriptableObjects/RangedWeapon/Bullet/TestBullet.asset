@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cd5994117fe594c41b928f04cafe602c, type: 3}
+  m_Name: TestBullet
+  m_EditorClassIdentifier: 
+  bulletId: bullet_normal_01
+  bulletName: Test Bullet
+  bulletSprite: {fileID: 21300000, guid: b382c41f6a534374390fe6d5e6e82ca8, type: 3}
+  boxSize: 0.2
+  segmentCount: 1
+  maxOnScreenBullets: 30
+  fireRateFrames: 1
+  bulletSpeedMult: 1
+  isLongLazer: 0
+  canDestroy: 1
+  trajectoryType: 0
+  initialBulletSpeedMult: 1
+  acceleration: 0.04
+  maxSpeed: 40
+  homingSmoothness: 0.5
+  velocityMode: 0
+  searchTargetPerFrames: 5
+  searchTargetCount: 60
+  rotateAimDegPerFrame: 5
+  turningFriction: 0.9
+  turningStop: 0
+  gravityScale: 1
+  waveAmplitude: 1.5
+  waveFrequency: 10
+  lifeTimeFrames: 120
+  hitRadius: 0.3
+  penetrationCount: 3
+  bounceCount: 3
+  bounceBounciness: 0.8
+  createVanishingPrefab: {fileID: 0}
+  damageMult: 1
+  criticalMult: 1
+  knockbackType: 0
+  hitStopFrames: 4
+  hitVFXPrefab: {fileID: 0}
+  terrainHitVFXPrefab: {fileID: 0}
+  vanishVFXPrefab: {fileID: 0}
+  hitSE: {fileID: 0}
+  bounceSE: {fileID: 0}
+  vanishSE: {fileID: 0}

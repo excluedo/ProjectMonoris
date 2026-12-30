@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ef693e6e2c31d4d83039f4fc8b98f3, type: 3}
+  m_Name: SmashZZ_Lw
+  m_EditorClassIdentifier: 
+  ownerCharacter: {fileID: 247533039755858543, guid: 63f43ef28feff4240bfb017694dd60f9, type: 3}
+  "timeline\u6F14\u51FA": {fileID: 0}
+  attackName: 
+  isAerialAttack: 0
+  cancelableFrame: 0
+  specialGaugeGain: 2
+  canLauncherChase: 0
+  chaseForce: 0
+  canPassThroughEnemies: 0
+  passThroughStartFrame: 0
+  passThroughEndFrame: 0
+  enableInvincibility: 0
+  invStartFrame: 0
+  invEndFrame: 0
+  derivations: []

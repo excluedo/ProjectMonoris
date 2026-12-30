@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50344627ace81bf4f906f03a894a749b, type: 3}
+  m_Name: TestInfinitGun
+  m_EditorClassIdentifier: 
+  rangedWPName: TestWeapon
+  rangedWPSprite: {fileID: 7000577335123920022, guid: 66f2de8449d3a9b4da1515c619738f0f, type: 3}
+  canScopeInAir: 1
+  scopingHoverMult: 0.15
+  canChangeScopingDir: 1
+  scopeRotationLimit_Min: 270
+  scopeRotationLimit_Max: 90
+  scopeSetupTimeMult: 1
+  scopeWindDownTimeMult: 1
+  scopingMoveSpeedMult: 0.75
+  aimSensibilityMult: 1
+  aimLineColor: {r: 1, g: 0, b: 0, a: 1}
+  aimLineLength: 15
+  absorbRequiredTime: 60
+  maxRecoilStock: 3
+  absorbCompleteVFX: {fileID: 0}
+  muzzleFlashPrefab: {fileID: 0}
+  fireRateFrames: 1
+  bulletSpeed: 25
+  attackPowerMult: 1.5
+  bulletKnockbackForce: 2
+  shootingRecoilForce: 2
+  maxUsingRecoil: 3
+  chargeFramesPerOneStock: 45
+  recoilDamageMult: 1.5
+  recoilForcePerOneStock: 3
+  recoilHitStopFrames: 12
+  recoilCameraShakeForce: 0.8
+  shootSE: {fileID: 0}
+  recoilShootSE: {fileID: 0}
+  absorbLoopSE: {fileID: 0}
+  absorbCompleteSE: {fileID: 0}

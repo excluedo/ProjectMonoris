@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1ef693e6e2c31d4d83039f4fc8b98f3, type: 3}
+  m_Name: AttackAir_1
+  m_EditorClassIdentifier: 
+  ownerCharacter: {fileID: 247533039755858543, guid: 63f43ef28feff4240bfb017694dd60f9, type: 3}
+  "timeline\u6F14\u51FA": {fileID: 11400000, guid: 54a4a06cba97e524281bc7ab720715a5, type: 2}
+  attackName: AttackAir_1
+  isAerialAttack: 1
+  hasGroundImpact: 0
+  groundImpact: {fileID: 0}
+  cancelableFrame: 17
+  totalDamage: 1
+  DPS: 3.5294118
+  totalGaugeGain: 1
+  canLauncherChase: 0
+  chaseForce: 0
+  canPassThroughEnemies: 0
+  passThroughStartFrame: 0
+  passThroughEndFrame: 0
+  enableInvincibility: 0
+  invStartFrame: 0
+  invEndFrame: 0
+  derivations:
+  - reserveType: 1
+    directionCondition: 0
+    nextAttack: {fileID: 11400000, guid: 6253270f4fb955144beb3f211b1d4da8, type: 2}
+  - reserveType: 1
+    directionCondition: 3
+    nextAttack: {fileID: 11400000, guid: 41f417e017c57174a926d4c0cb740d7d, type: 2}
+  - reserveType: 1
+    directionCondition: 4
+    nextAttack: {fileID: 11400000, guid: b92e78fbdef15ef42a03b30a08583cc2, type: 2}

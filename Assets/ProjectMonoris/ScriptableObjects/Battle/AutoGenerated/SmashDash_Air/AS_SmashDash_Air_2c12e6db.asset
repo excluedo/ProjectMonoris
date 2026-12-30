@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23afd1ac745dad2409b646e48a9ccf8b, type: 3}
+  m_Name: AS_SmashDash_Air_2c12e6db
+  m_EditorClassIdentifier: 
+  attribute: 2
+  isStepAction: 0
+  isAttackStart: 0
+  isHitDuration: 1
+  isAttackEnd: 0
+  isFollowThrough: 0
+  canMoving: 0
+  applyAerialSnap: 1
+  hitStartFrame: 4
+  hitDuration: 6
+  StepFrames: 0
+  isShadingPrefab: 0
+  prefabShadeSettings: []
+  hitboxList:
+  - hitboxType: 1
+    offset: {x: 0.27, y: 0.51}
+    hitboxSize: {x: 2.61, y: 2.7}
+    angle: 0
+  damage: 9
+  specialGaugeGain: 2
+  knockbackForce: 8
+  upwardForce: 12
+  disableAerialFreeze: 1
+  knockbackType: 1
+  knockbackTime: 2
+  enableAerialSnap: 1
+  inwardPullForce: 50
+  aerialYSnapAmount: 50
+  aerialSnapPivotOffset: {x: 1, y: 1}
+  enableDyson: 0
+  dysonForce_X: 5
+  dysonForce_Y: 5
+  dysonPivotOffset: {x: 0, y: 0}
+  isMikiri: 0
+  moveDistance: 0
+  moveForce_Y: 2
+  moveR: 0
+  stopInputMultiple: 0
+  verticalMovePercentage: 3
+  horizontalMovePercentage: 100
+  enableRepeat: 0
+  repeatCount: 1
+  isLinearContinuousMove: 0
+  directionChange: 0
+  originalMovingMult: 0
+  weakMovingMult: 0.6
+  normalMovingMult: 1
+  strongMovingMult: 1.2
