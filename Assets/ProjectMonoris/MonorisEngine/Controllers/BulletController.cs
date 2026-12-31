@@ -237,7 +237,7 @@ namespace MonorisEngine.Controllers
                 bulletCtx.gunData.attackPowerMult * bulletCtx.bulletData.damageMult * bulletCtx.shooterInfo.shootingDex;
             notify.damage = baseDamage;
 
-            notify.HitReaction = new HitReactionRequest
+            notify.hitReaction = new HitReactionRequest
             {
                 forceVector = knockDir * 5f, // 仮のノックバック力
                 knockbackFrames = 8,

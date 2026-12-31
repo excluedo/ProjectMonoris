@@ -616,7 +616,7 @@ namespace MonorisEngine.Logic
                     notify.shakeFrames = Mathf.RoundToInt(notify.shakeFrames * damageMultiplier);
                     notify.flashFrames = Mathf.RoundToInt(notify.flashFrames * (damageMultiplier * 0.5f + 0.2f));
 
-                    enemyCtx.battleCtx.damagedNotification.HitReaction = notify; // 被害対象者に持たせる
+                    enemyCtx.battleCtx.damagedNotification.hitReaction = notify; // 被害対象者に持たせる
                     var notification = enemyCtx.battleCtx.damagedNotification;
                     float damage = notification.damage;
 

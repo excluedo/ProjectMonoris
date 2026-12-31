@@ -38,13 +38,13 @@ namespace MonorisEngine.Logic
         void HitReactionRequest(ref CharacterContext ctx, ref DamagedNotification notify)
         {
 
-            HitReactionRequest reaction = notify.HitReaction;
+            HitReactionRequest reaction = notify.hitReaction;
 
             if (ctx.battleCtx.isBroken) reaction.knockbackFrames *= 2; // ブレイク中はノックバック時間倍増
 
-            if (notify.HitReaction.hitStopFrames > 0 && !ctx.battleCtx.isAttackerHitStop) ctx.state.isHitStopping = true;
-            if (notify.HitReaction.shakeFrames > 0) ctx.battleCtx.isHitShaking = true;
-            if (notify.HitReaction.flashFrames > 0) ctx.battleCtx.isHitFlashing = true;
+            if (notify.hitReaction.hitStopFrames > 0 && !ctx.battleCtx.isAttackerHitStop) ctx.state.isHitStopping = true;
+            if (notify.hitReaction.shakeFrames > 0) ctx.battleCtx.isHitShaking = true;
+            if (notify.hitReaction.flashFrames > 0) ctx.battleCtx.isHitFlashing = true;
 
             // まだノックバックはさせない（ヒットストップ後にノックバックさせる）
             ctx.state.isKnockbacking = false;

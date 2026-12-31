@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
@@ -11,9 +12,15 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="">
-      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+    <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="Refactor gauge and status shift notifications&#10;&#10;Rename the hit-reaction field, add character authority skeletons, and update Rider settings.">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -45,64 +52,68 @@
     <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ScopeLogic.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ShootingLogic.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
+  <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.990360377575857E-43" />
-      <entry key="MS500" value="1.236122291302575E-8" />
-      <entry key="S2" value="0.03898498818652222" />
-      <entry key="S5" value="1.0393082839065289" />
-      <entry key="S10" value="3.421842787459525" />
-      <entry key="S30" value="7.841965434486218" />
-      <entry key="S60" value="9.69203557497188" />
-      <entry key="M2" value="10.782052255389955" />
-      <entry key="M5" value="11.510956730913708" />
-      <entry key="M10" value="12.72733461516369" />
-      <entry key="M15" value="16.08470510240289" />
-      <entry key="M30" value="31.423682950390628" />
-      <entry key="H1" value="55.318886634292966" />
-      <entry key="H2" value="77.80363896061513" />
-      <entry key="H4" value="93.66990940052315" />
-      <entry key="D1" value="110.24107367904561" />
-      <entry key="W1" value="113.45299150681834" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="2.5610192242364514E-236" />
+      <entry key="S2" value="1.8431314039146604E-59" />
+      <entry key="S5" value="7.22655638010937E-24" />
+      <entry key="S10" value="6.6743168345177715E-12" />
+      <entry key="S30" value="7.628607877292773E-4" />
+      <entry key="S60" value="0.08200420353228856" />
+      <entry key="M2" value="0.8570799751587656" />
+      <entry key="M5" value="4.048172829538055" />
+      <entry key="M10" value="12.728906746533598" />
+      <entry key="M15" value="26.208938031011986" />
+      <entry key="M30" value="74.65917820291209" />
+      <entry key="H1" value="147.98111612941292" />
+      <entry key="H2" value="226.65938684561567" />
+      <entry key="H4" value="298.36216438255593" />
+      <entry key="D1" value="400.4470903171646" />
+      <entry key="W1" value="424.699324520221" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0" />
-      <entry key="S60" value="1.0" />
-      <entry key="M2" value="1.0000000000010565" />
-      <entry key="M5" value="1.0000238802321029" />
-      <entry key="M10" value="1.0080328866484078" />
-      <entry key="M15" value="1.0584655155742002" />
-      <entry key="M30" value="1.4759581934074497" />
-      <entry key="H1" value="2.5463924007551197" />
-      <entry key="H2" value="3.9662535226467823" />
-      <entry key="H4" value="5.189186364603171" />
-      <entry key="D1" value="6.645665231124804" />
-      <entry key="W1" value="6.947904591437169" />
+      <entry key="MS500" value="1.0002128316014496" />
+      <entry key="S2" value="1.1207838943704904" />
+      <entry key="S5" value="1.4293422335652304" />
+      <entry key="S10" value="1.6552421182799244" />
+      <entry key="S30" value="1.8687596295622306" />
+      <entry key="S60" value="1.9518089722010985" />
+      <entry key="M2" value="2.164464101968677" />
+      <entry key="M5" value="2.81632893174916" />
+      <entry key="M10" value="3.674788896021908" />
+      <entry key="M15" value="4.42565806110157" />
+      <entry key="M30" value="5.904428196423443" />
+      <entry key="H1" value="7.250075405859946" />
+      <entry key="H2" value="8.739002643683802" />
+      <entry key="H4" value="10.724273664977604" />
+      <entry key="D1" value="14.691224914688672" />
+      <entry key="W1" value="15.798055780004033" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6058682490579517E-38" />
-      <entry key="MS500" value="3.911810684763631E-8" />
-      <entry key="S2" value="0.05033813510895801" />
-      <entry key="S5" value="1.1996326514279594" />
-      <entry key="S10" value="3.8184368263676314" />
-      <entry key="S30" value="8.574827828669731" />
-      <entry key="S60" value="10.54781591042333" />
-      <entry key="M2" value="11.707054800964059" />
-      <entry key="M5" value="12.480254735517624" />
-      <entry key="M10" value="13.719562850551203" />
-      <entry key="M15" value="17.13147733495305" />
-      <entry key="M30" value="32.890056653561736" />
-      <entry key="H1" value="57.85675257104456" />
-      <entry key="H2" value="81.76356017493161" />
-      <entry key="H4" value="98.8551241423099" />
-      <entry key="D1" value="116.88592699395727" />
-      <entry key="W1" value="120.40077580479453" />
+      <entry key="MS100" value="1.6099264644875478E-14" />
+      <entry key="MS500" value="0.0018535771814353898" />
+      <entry key="S2" value="0.3068199208942422" />
+      <entry key="S5" value="0.9318664196414647" />
+      <entry key="S10" value="1.3619576960828217" />
+      <entry key="S30" value="1.7595780970358812" />
+      <entry key="S60" value="1.9755428545874358" />
+      <entry key="M2" value="2.984074232247024" />
+      <entry key="M5" value="6.837940051216398" />
+      <entry key="M10" value="16.38353729726948" />
+      <entry key="M15" value="30.61733629641137" />
+      <entry key="M30" value="80.55075971097276" />
+      <entry key="H1" value="155.2222775729423" />
+      <entry key="H2" value="235.39203481182196" />
+      <entry key="H4" value="309.0818599900468" />
+      <entry key="D1" value="415.1370886577604" />
+      <entry key="W1" value="440.4971868932608" />
     </decayedShown>
+  </component>
+  <component name="PerforceDirect.Settings">
+    <option name="CHARSET" value="none" />
   </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1,
@@ -130,8 +141,8 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "rider.solution.caches.last.open.build": "RD-263.9005.134",
-    "rider.solution.caches.last.open.time": "1798589175478",
-    "settings.editor.selected.configurable": "editor.preferences.tabs"
+    "rider.solution.caches.last.open.time": "1798673808733",
+    "settings.editor.selected.configurable": "com.intellij.air.settings.commitMessage"
   }
 }]]></component>
   <component name="RunManager" selected="Unity エディターにアタッチ.Unity エディターにアタッチ">
@@ -183,6 +194,7 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
   <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
   <component name="UnityProjectDiscoverer">
     <option name="hasUnityReference" value="true" />
@@ -192,6 +204,8 @@
   <component name="UnityUnitTestConfiguration" currentTestLauncher="Both" />
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+    <MESSAGE value="Initial commit: remove Credentials.json" />
+    <option name="LAST_COMMIT_MESSAGE" value="" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

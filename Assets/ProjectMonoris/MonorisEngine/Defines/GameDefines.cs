@@ -35,20 +35,43 @@ namespace MonorisEngine.Defines
     // 各種ゲージシフトのイベントハンドラー用
     public struct GaugeShiftNotify
     {
-        GaugeType type;
-        ShiftType shiftType;
-        ShiftMode shiftMode;
+        public GaugeType type;
+        public float floatNumber;
+        public GaugeShiftType shiftType;
+        public ShiftMode shiftMode;
+        public bool isShiftMaxValue; // 最大値をシフト
+        public bool canHappyDelete; // シフトにより可能かどうか
     }
 
-    public enum ShiftType
+    public struct StatusShiftNotify
     {
+        public StatusType type;
+        public int integerNumber;
+        
+    }
 
+    public enum GaugeShiftType
+    {
+        Add,
+        SetCurrentMultiple, //　％固定
+        SetMaxMultiple, //　％固定
+        AddCurrentMultiple, // ％分だけ増減
+        AddMaxMultiple, // ％分だけ増減
+    }
+
+    public enum StatusShiftType
+    {
+        Add,
+        SetMultiple,
     }
 
     public enum ShiftMode
     {
-        Inclease, Declease, IncleasePercent, DecleasePercent, SetPercent, SetPercentNoneGain, SetPercentNoneReduce,  
+        Shift, // 単純シフト
+        ShiftAndNotGain, // シフトするが現在値よりも増加はしない
+        ShiftAndNotReduce, // シフトするが現在値よりも減少はしない
     }
+
 
     public enum ActionType
     {

@@ -235,7 +235,7 @@ namespace MonorisEngine.Core
         public float sleepBuildUpMult; // 睡眠ゲージ蓄積値
         public bool isCritical; // クリティカルヒット
 
-        public HitReactionRequest HitReaction; // ヒットリアクション
+        public HitReactionRequest hitReaction; // ヒットリアクション
 
         public void Default()
         {

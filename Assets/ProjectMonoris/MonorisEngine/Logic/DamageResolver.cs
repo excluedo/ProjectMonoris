@@ -71,7 +71,7 @@ namespace MonorisEngine.Logic
                 burnBuildUpMult = burnBuildUpMult,
                 isCritical = attackerCtx.battleCtx.Wazamae,
 
-                HitReaction = default,
+                hitReaction = default,
             };
 
             victimCtx.battleCtx.damagedNotification = notify; // 被害対象者に持たせる
@@ -250,7 +250,7 @@ namespace MonorisEngine.Logic
                 HitReactionRequest atkNotify = new HitReactionRequest();
                 atkNotify.Default();
                 atkNotify.forceVector = victimCtx.currentAttackData.parryData.parrySuccessKnockbackPower;
-                attackerCtx.battleCtx.damagedNotification.HitReaction = atkNotify;
+                attackerCtx.battleCtx.damagedNotification.hitReaction = atkNotify;
             }
 
             // スーパー・ハイパーアーマー判定

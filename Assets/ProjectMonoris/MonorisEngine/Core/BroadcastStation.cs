@@ -10,7 +10,8 @@ public delegate void DamagedHandler(ref CharacterContext ctx, ref DamagedNotific
 public delegate void AilmentInflictedHandler(ref CharacterContext ctx, int id);
 public delegate void AilmentClearedHandler(ref CharacterContext ctx, int id);
 
-public delegate void StatusShiftHandler(ref CharacterContext ctx, float num, bool isMultiple);
+public delegate void GaugeShiftHandler(ref CharacterContext ctx, GaugeShiftNotify notify);
+public delegate void StatusShiftHandler(ref CharacterContext ctx, StatusShiftNotify notify);
 
 public delegate void DestroyHandler(ref CharacterContext ctx);
 
