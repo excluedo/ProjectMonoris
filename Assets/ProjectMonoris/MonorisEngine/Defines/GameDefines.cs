@@ -36,7 +36,7 @@ namespace MonorisEngine.Defines
     public struct GaugeShiftNotify
     {
         public GaugeType type;
-        public float floatNumber;
+        public float value;
         public GaugeShiftType shiftType;
         public ShiftMode shiftMode;
         public bool isShiftMaxValue; // 最大値をシフト
@@ -46,17 +46,17 @@ namespace MonorisEngine.Defines
     public struct StatusShiftNotify
     {
         public StatusType type;
-        public int integerNumber;
-        
+        public float value;
+        public StatusShiftType shiftType;
     }
 
     public enum GaugeShiftType
     {
         Add,
-        SetCurrentMultiple, //　％固定
-        SetMaxMultiple, //　％固定
-        AddCurrentMultiple, // ％分だけ増減
-        AddMaxMultiple, // ％分だけ増減
+        AddCurrentMultiple, // 現在値の％分だけ増減
+        AddMaxMultiple, // 最大値の％分だけ増減
+        SetCurrentMultiple, //　現在値より％固定
+        SetMaxMultiple, //　最大値より％固定
     }
 
     public enum StatusShiftType

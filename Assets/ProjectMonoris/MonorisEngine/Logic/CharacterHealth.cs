@@ -216,6 +216,7 @@ namespace MonorisEngine.Logic
 
         void OnHappyDelete(ref CharacterContext ctx)
         {
+            ctx.Systems.Broadcaster.OnDamaged -= TakeDamage;
             ctx.Systems.Broadcaster.OnHappyDelete -= OnHappyDelete;
         }
 

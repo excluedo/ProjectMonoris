@@ -1,4 +1,6 @@
-﻿using UnityEngine;using System.Collections.Generic;using Sirenix.OdinInspector;
+﻿using UnityEngine;
+using System.Collections.Generic;
+using Sirenix.OdinInspector;
 
 namespace MonorisEngine.Defines
 {
@@ -22,6 +24,8 @@ namespace MonorisEngine.Defines
         public float maxAngerGauge; // 最大怒りゲージ
 
         // 状態異常耐性
+        public float[] ailmentResistMult_Arr;
+        [Range(0, 100)] public float stunResistMult; // スタン耐性値（100で完全耐性）
         [Range(0, 100)] public float stunResistMult; // スタン耐性値（100で完全耐性）
         [Range(0, 100)] public float dizzyResistMult; // ぴより耐性値（100で完全耐性）
         [Range(0, 100)] public float sleepResistMult; // 眠り耐性値（100で完全耐性）

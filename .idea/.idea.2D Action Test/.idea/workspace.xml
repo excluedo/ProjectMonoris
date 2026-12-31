@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
   <component name="AirSandboxBuildReloadHold">{}</component>
   <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
   <component name="AutoImportSettings">
@@ -12,15 +13,17 @@
     <configurations />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="Refactor gauge and status shift notifications&#10;&#10;Rename the hit-reaction field, add character authority skeletons, and update Rider settings.">
+    <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/Font/A-OTF-RyuminPr5-ExBold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/Font/A-OTF-RyuminPr5-ExBold SDF.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/Interfaces.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/Interfaces.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/CharacterStatsSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/CharacterStatsSO.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -31,85 +34,66 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/Editor/AssamFolderJumperWindow.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Defines/AIBehaviorSO.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Directors/GameDirector.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentConditionEvaluator.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentEffectExecutor.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/BulletCalculator.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/DodgeLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_IsActionTransitionLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GizmoDrawer.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GroundAABBRuler.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/GuardLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/HandleAttackLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/JumpLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/RefreshLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ScopeLogic.cs" root0="SKIP_HIGHLIGHTING" />
-    <setting file="mock://C:/Users/kanapi/Works/Unity/2D Action Test/Assets/ProjectMonoris/MonorisEngine/Logic/ShootingLogic.cs" root0="SKIP_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/StatusShiftLogic.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="2.5610192242364514E-236" />
-      <entry key="S2" value="1.8431314039146604E-59" />
-      <entry key="S5" value="7.22655638010937E-24" />
-      <entry key="S10" value="6.6743168345177715E-12" />
-      <entry key="S30" value="7.628607877292773E-4" />
-      <entry key="S60" value="0.08200420353228856" />
-      <entry key="M2" value="0.8570799751587656" />
-      <entry key="M5" value="4.048172829538055" />
-      <entry key="M10" value="12.728906746533598" />
-      <entry key="M15" value="26.208938031011986" />
-      <entry key="M30" value="74.65917820291209" />
-      <entry key="H1" value="147.98111612941292" />
-      <entry key="H2" value="226.65938684561567" />
-      <entry key="H4" value="298.36216438255593" />
-      <entry key="D1" value="400.4470903171646" />
-      <entry key="W1" value="424.699324520221" />
+      <entry key="MS500" value="4.841240670916901E-82" />
+      <entry key="S2" value="2.3337079090341482E-20" />
+      <entry key="S5" value="6.924062434869685E-8" />
+      <entry key="S10" value="0.0010656083860954295" />
+      <entry key="S30" value="0.74705770137942" />
+      <entry key="S60" value="4.511978105388825" />
+      <entry key="M2" value="12.737579063257828" />
+      <entry key="M5" value="31.71199527738201" />
+      <entry key="M10" value="53.710322866340505" />
+      <entry key="M15" value="71.5087852418335" />
+      <entry key="M30" value="129.18097914328925" />
+      <entry key="H1" value="249.69272928606938" />
+      <entry key="H2" value="439.1822356493243" />
+      <entry key="H4" value="668.7028318306836" />
+      <entry key="D1" value="1092.2091770642762" />
+      <entry key="W1" value="1210.3304809780727" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0002128316014496" />
-      <entry key="S2" value="1.1207838943704904" />
-      <entry key="S5" value="1.4293422335652304" />
-      <entry key="S10" value="1.6552421182799244" />
-      <entry key="S30" value="1.8687596295622306" />
-      <entry key="S60" value="1.9518089722010985" />
-      <entry key="M2" value="2.164464101968677" />
-      <entry key="M5" value="2.81632893174916" />
-      <entry key="M10" value="3.674788896021908" />
-      <entry key="M15" value="4.42565806110157" />
-      <entry key="M30" value="5.904428196423443" />
-      <entry key="H1" value="7.250075405859946" />
-      <entry key="H2" value="8.739002643683802" />
-      <entry key="H4" value="10.724273664977604" />
-      <entry key="D1" value="14.691224914688672" />
-      <entry key="W1" value="15.798055780004033" />
+      <entry key="MS500" value="1.0004937266700429" />
+      <entry key="S2" value="1.1530316505039064" />
+      <entry key="S5" value="1.6603083200640874" />
+      <entry key="S10" value="2.4851497427030225" />
+      <entry key="S30" value="4.20293408962747" />
+      <entry key="S60" value="5.5213857819141765" />
+      <entry key="M2" value="8.55486878193054" />
+      <entry key="M5" value="17.41409622110771" />
+      <entry key="M10" value="27.033921671017726" />
+      <entry key="M15" value="35.21082807937474" />
+      <entry key="M30" value="64.34439284484338" />
+      <entry key="H1" value="123.84905848944145" />
+      <entry key="H2" value="203.65985146131706" />
+      <entry key="H4" value="278.0005098487629" />
+      <entry key="D1" value="377.355908091765" />
+      <entry key="W1" value="400.0087882769722" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.6099264644875478E-14" />
-      <entry key="MS500" value="0.0018535771814353898" />
-      <entry key="S2" value="0.3068199208942422" />
-      <entry key="S5" value="0.9318664196414647" />
-      <entry key="S10" value="1.3619576960828217" />
-      <entry key="S30" value="1.7595780970358812" />
-      <entry key="S60" value="1.9755428545874358" />
-      <entry key="M2" value="2.984074232247024" />
-      <entry key="M5" value="6.837940051216398" />
-      <entry key="M10" value="16.38353729726948" />
-      <entry key="M15" value="30.61733629641137" />
-      <entry key="M30" value="80.55075971097276" />
-      <entry key="H1" value="155.2222775729423" />
-      <entry key="H2" value="235.39203481182196" />
-      <entry key="H4" value="309.0818599900468" />
-      <entry key="D1" value="415.1370886577604" />
-      <entry key="W1" value="440.4971868932608" />
+      <entry key="MS100" value="0.027584468634082968" />
+      <entry key="MS500" value="0.48792943203261174" />
+      <entry key="S2" value="0.9645620036466912" />
+      <entry key="S5" value="1.5389168133246183" />
+      <entry key="S10" value="2.3756264257144832" />
+      <entry key="S30" value="4.864083966964274" />
+      <entry key="S60" value="9.968172163455806" />
+      <entry key="M2" value="21.228765096484487" />
+      <entry key="M5" value="49.055687409257914" />
+      <entry key="M10" value="80.68117647313174" />
+      <entry key="M15" value="106.6597977675123" />
+      <entry key="M30" value="193.46027109436375" />
+      <entry key="H1" value="373.4701718361944" />
+      <entry key="H2" value="642.7780122774519" />
+      <entry key="H4" value="946.65707553553" />
+      <entry key="D1" value="1469.5538042887372" />
+      <entry key="W1" value="1610.3375292331848" />
     </decayedShown>
   </component>
   <component name="PerforceDirect.Settings">
@@ -145,6 +129,11 @@
     "settings.editor.selected.configurable": "com.intellij.air.settings.commitMessage"
   }
 }]]></component>
+  <component name="RunAnythingCache">
+    <option name="myCommands">
+      <command value="これは何？" />
+    </option>
+  </component>
   <component name="RunManager" selected="Unity エディターにアタッチ.Unity エディターにアタッチ">
     <configuration name="ユニットテスト (バッチモード)" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.0.25f1\Editor\Unity.exe" />
@@ -205,7 +194,9 @@
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
     <MESSAGE value="Initial commit: remove Credentials.json" />
-    <option name="LAST_COMMIT_MESSAGE" value="" />
+    <MESSAGE value="Refactor gauge and status shift notifications&#10;&#10;Rename the hit-reaction field, add character authority skeletons, and update Rider settings." />
+    <MESSAGE value="ゲージ・ステータスシフト通知を再構成&#10;&#10;通知用デリゲートとシフト種別を拡張し、ヒットリアクション参照を更新。キャラクターの体力・状態権限クラスとRider設定を追加。" />
+    <option name="LAST_COMMIT_MESSAGE" value="ゲージ・ステータスシフト通知を再構成&#10;&#10;通知用デリゲートとシフト種別を拡張し、ヒットリアクション参照を更新。キャラクターの体力・状態権限クラスとRider設定を追加。" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

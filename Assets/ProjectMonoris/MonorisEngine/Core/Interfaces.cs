@@ -93,6 +93,26 @@ namespace MonorisEngine.Core
     }
 
 
+    public interface IStatus
+    {
+        public void ResetStatus(StatusType type);
+        public void ResetMaxGauge(GaugeType type);
+        public int GetStatus(StatusType type);
+        public float GetGauge(GaugeType type);
+        public void SetStatus(StatusType type, int value);
+        public void SetGauge(GaugeType type, float value);
+        public float GetAilmentResistMult(int ailmentId);
+        public void SetAilmentResistMult(int ailmentId, float value);
+
+    }
+
+    public interface IStatusShifter
+    {
+        public void StatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify);
+        public void GaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify);
+        public void RebuildStatusShift(ref CharacterContext ctx);
+    }
+
     public interface IBroadcaster
     {
         event StateChangeHandler OnStateChanged;
@@ -101,6 +121,8 @@ namespace MonorisEngine.Core
         event DamagedHandler OnDamaged;
         event AilmentInflictedHandler OnAilmentInflicted;
         event AilmentClearedHandler OnAilmentCleared;
+        event GaugeShiftHandler OnGaugeShift;
+        event StatusShiftHandler OnStatusShift;
 
         event DestroyHandler OnHappyDelete;
 
@@ -111,10 +133,13 @@ namespace MonorisEngine.Core
         public void BroadcastAilmentInflicted(ref CharacterContext ctx, int id);
         public void BroadcastAilmentCleared(ref CharacterContext ctx, int id);
         public void BroadcastDestroyed(ref CharacterContext ctx);
+        public void BroadcastGaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify);
+        public void BroadcastStatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify);
     }
+}
 
 
-    public interface IEquipmentModule
+public interface IEquipmentModule
     {
         public void Setup(ref CharacterContext ctx);
     }

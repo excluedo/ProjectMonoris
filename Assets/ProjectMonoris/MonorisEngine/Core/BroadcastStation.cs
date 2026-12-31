@@ -10,8 +10,8 @@ public delegate void DamagedHandler(ref CharacterContext ctx, ref DamagedNotific
 public delegate void AilmentInflictedHandler(ref CharacterContext ctx, int id);
 public delegate void AilmentClearedHandler(ref CharacterContext ctx, int id);
 
-public delegate void GaugeShiftHandler(ref CharacterContext ctx, GaugeShiftNotify notify);
-public delegate void StatusShiftHandler(ref CharacterContext ctx, StatusShiftNotify notify);
+public delegate void GaugeShiftHandler(ref CharacterContext ctx, ref GaugeShiftNotify notify);
+public delegate void StatusShiftHandler(ref CharacterContext ctx, ref StatusShiftNotify notify);
 
 public delegate void DestroyHandler(ref CharacterContext ctx);
 
@@ -25,6 +25,8 @@ namespace MonorisEngine.Core
         public event DamagedHandler OnDamaged;
         public event AilmentInflictedHandler OnAilmentInflicted;
         public event AilmentClearedHandler OnAilmentCleared;
+        public event GaugeShiftHandler OnGaugeShift;
+        public event StatusShiftHandler OnStatusShift;
 
 
 
@@ -60,6 +62,15 @@ namespace MonorisEngine.Core
             OnAilmentCleared?.Invoke(ref ctx, id);
         }
 
+        public void BroadcastGaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify)
+        {
+            OnGaugeShift?.Invoke(ref ctx, notify);
+        }
+
+        public void BroadcastStatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify)
+        {
+            OnStatusShift?.Invoke(ref ctx, notify);
+        }
 
 
 

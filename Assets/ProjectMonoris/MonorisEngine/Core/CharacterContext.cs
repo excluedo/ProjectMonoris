@@ -93,6 +93,7 @@ namespace MonorisEngine.Core
     {
         public ICharacterMonoBeer myBeer { get; set; } // 自分の親
         public IController Controller { get; set; }
+        public 
         public IBroadcaster Broadcaster { get; set; }
         public ShootingInfo ShootingInfo { get; set; }
         public ITimelineAnalyzer TimelineAnalizer { get; set; }
