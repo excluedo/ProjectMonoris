@@ -22,39 +22,6 @@ namespace MonorisEngine.Core
 
 
     /// <summary>
-    /// アクションが実行できるかどうかを判定するヘルパークラス
-    /// </summary>
-    public static class StateConditionHelper
-    {
-        //// どんなアクションも割り込めない 「強制ロック」 状態
-        //public static bool IsSystemLocked(ref CharacterContext ctx)
-        //{
-        //    return ctx.state.isHitStopping
-        //        || ctx.state.isKnockbacking
-        //        || ctx.state.isLeanBacking
-        //        || ctx.state.isStunning
-        //        || ctx.state.isKnockUpping
-        //        || ctx.state.isKnockFalling
-        //        || ctx.state.isKnockDown
-        //        || ctx.state.isBlownAway
-        //        || ctx.state.isBrakeTransition
-        //        || ctx.state.isPhaseTransition;
-        //}
-
-        //// アクションが出せる基本条件
-        //public static bool CanStartStandardAction(ref CharacterContext ctx)
-        //{
-        //    if (IsSystemLocked(ref ctx)) return false;
-        //    if (ctx.state.isSlopeSlipping) return false;
-        //    return true;
-        //}
-
-
-        // End Of Class
-    }
-
-
-    /// <summary>
     /// CTXの初期設定を行い、全クラスを作成しCTXに詰めるヘルパークラス
     /// </summary>
     public static class CreateSystems
@@ -86,8 +53,11 @@ namespace MonorisEngine.Core
 
         public static void CreateCharacterSystems(ref CharacterContext ctx)
         {
-            ctx.Systems.Controller = new Controllers.CharacterController(ref ctx);
             ctx.Systems.Broadcaster = new BroadcastStation();
+            ctx.Systems.Controller = new Controllers.CharacterController(ref ctx);
+            ctx.Systems.Parameter = new CharacterParameter(ref ctx);
+            ctx.Systems.StatusAuthority = new CharacterStatusAuthority(ref ctx);
+            ctx.Systems.StatusShifter = new StatusShiftLogic(ref ctx);
             ctx.Systems.ShootingInfo = new ShootingInfo();
             ctx.Systems.TimelineAnalizer = new AnalyzeAndBuildLogic();
             ctx.Systems.State = new StateRegistry(ref ctx);

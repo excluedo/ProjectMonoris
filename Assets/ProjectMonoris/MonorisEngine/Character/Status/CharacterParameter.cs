@@ -1,103 +1,8 @@
-using UnityEngine;using System.Collections.Generic;
-using Sirenix.OdinInspector;
-using MonorisEngine.Defines;
-using MonorisEngine.Controllers;
-using MonorisEngine.Logic;
-using System;
-using ADBannerView = UnityEngine.iOS.ADBannerView;
+﻿using MonorisEngine.Defines;
 
 namespace MonorisEngine.Core
 {
-
-    public class CharacterStatusAuthority
-    {
-        BaseParam param;
-        CurrentStatusParameter status;
-        
-        // 状態異常耐性
-        [Range(0, 100)] float ailmentResistMult;
-
-        
-        public CharacterStatusAuthority(ref CharacterContext ctx)
-        {
-            status = new CurrentStatusParameter(ref ctx);
-            
-            // 最大値の代入
-            param = ctx.MyStats.baseParam;
-            status.SetStatus(StatusType.STR, param.STR); 
-            status.SetStatus(StatusType.AGI, param.AGI); 
-            status.SetStatus(StatusType.DEX, param.DEX); 
-            status.SetStatus(StatusType.INT, param.INT); 
-            status.SetStatus(StatusType.VIT, param.VIT); 
-            status.SetStatus(StatusType.LUK, param.LUK); 
-            status.SetGauge(GaugeType.HP, param.maxHP);
-            status.SetGauge(GaugeType.Stamina, param.maxStamina);
-            status.SetGauge(GaugeType.Break, param.maxHP * param.brokenEnterHPMult);
-            status.SetGauge(GaugeType.Special, param.maxSpecialGauge);
-            status.SetGauge(GaugeType.Guard, param.maxGuardGauge);
-            status.SetGauge(GaugeType.Anger, param.maxAngerGauge);
-            
-            ctx.Systems.Broadcaster.OnStatusShift += StatusShift;
-            ctx.Systems.Broadcaster.OnGaugeShift += GaugeShift;
-            ctx.Systems.Broadcaster.OnHappyDelete += OnHappyDelete;
-
-        }
-
-
-        void StatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify)
-        {
-           int baseValue = status.GetStatus(notify.type);
-            
-           int shiftValue = notify.shiftType switch
-           {
-               StatusShiftType.Add => Mathf.RoundToInt(baseValue + notify.value),
-               StatusShiftType.SetMultiple => Mathf.RoundToInt(baseValue * notify.value),
-               _ => baseValue
-           };
-           
-           status.SetStatus(notify.type, shiftValue);
-        }
-        
-        
-        void GaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify)
-        {
-            var param = ctx.MyStats.baseParam;
-            float baseValue = status.GetGauge(notify.type);
-            bool isSet = false;
-
-            switch (notify.shiftType)
-            {
-                case GaugeShiftType.Add: baseValue = notify.value; break;
-                case GaugeShiftType.AddCurrentMultiple: 
-            }
-            
-            float shiftValue = notify.shiftType switch
-            {
-                GaugeShiftType.Add => notify.value,
-                GaugeShiftType.AddCurrentMultiple => status.GetGauge(notify.type) * notify.value,
-                GaugeShiftType.AddMaxMultiple => param.
-                
-                
-            };
-        }
-        
-        
-        void CaluculateAdd
-        
-
-        void OnHappyDelete(ref CharacterContext ctx)
-        {
-            ctx.Systems.Broadcaster.OnStatusShift -= StatusShift;
-            ctx.Systems.Broadcaster.OnGaugeShift -= GaugeShift;
-            ctx.Systems.Broadcaster.OnHappyDelete -= OnHappyDelete;
-        }
-
-
-
-        // End Of Class
-    }
-
-    public class CurrentStatusParameter : IStatus
+    public class CharacterParameter : IParameter
     {
         BaseParam param;
         
@@ -128,15 +33,53 @@ namespace MonorisEngine.Core
         // 状態異常抵抗値（配列番号と状態異常IDはちゃんと揃えてね✨️）
         float[] ailmentResistMult_Arr; 
 
-        public CurrentStatusParameter(ref CharacterContext ctx)
+        public CharacterParameter(ref CharacterContext ctx)
         {
             param = ctx.MyStats.baseParam;
             
             // 配列の中身のコピー（※参照渡しにはしない）
             var arr = ctx.MyStats.baseParam.ailmentResistMult_Arr;
             ailmentResistMult_Arr = (float[])arr.Clone();
+            
+            // 最大値の代入
+            SetStatus(StatusType.STR, param.STR); 
+            SetStatus(StatusType.AGI, param.AGI); 
+            SetStatus(StatusType.DEX, param.DEX); 
+            SetStatus(StatusType.INT, param.INT); 
+            SetStatus(StatusType.VIT, param.VIT); 
+            SetStatus(StatusType.LUK, param.LUK); 
+            SetGauge(GaugeType.HP, param.maxHP);
+            SetGauge(GaugeType.Stamina, param.maxStamina);
+            SetGauge(GaugeType.Break, param.maxHP * param.brokenEnterHPMult);
+            SetGauge(GaugeType.Special, param.maxSpecialGauge);
+            SetGauge(GaugeType.Guard, param.maxGuardGauge);
+            SetGauge(GaugeType.Anger, param.maxAngerGauge);
+            
+            // 状態異常耐性値の代入
+            for (int i = 0; i < param.ailmentResistMult_Arr.Length; i++)
+            {
+                SetAilmentResistMult(i, param.ailmentResistMult_Arr[i]);
+            }
         }
+        
 
+        public void ResetAllStatusAndGauge(ref CharacterContext ctx)
+        {
+            param = ctx.MyStats.baseParam;
+            STR =  param.STR;
+            AGI = param.AGI;
+            DEX = param.DEX;
+            INT = param.INT;
+            VIT = param.VIT;
+            LUK = param.LUK;
+            maxHP = param.maxHP;
+            maxStamina = param.maxStamina;
+            maxBreakGauge = param.maxHP * param.brokenEnterHPMult;
+            maxSpecialGauge = param.maxSpecialGauge;
+            maxGuardGauge = param.maxGuardGauge;
+            maxAngerGauge = param.maxAngerGauge;
+        }
+        
         public void ResetStatus(StatusType type)
         {
             switch (type)
@@ -220,6 +163,38 @@ namespace MonorisEngine.Core
             }
         }
 
+        public float GetMaxGaugeValue(GaugeType type)
+        {
+            float maxValue = type switch
+            {
+                GaugeType.HP => param.maxHP,
+                GaugeType.Stamina => param.maxStamina,
+                GaugeType.Special => param.maxSpecialGauge,
+                GaugeType.Break => param.maxHP * param.brokenEnterHPMult,
+                GaugeType.Guard => param.maxGuardGauge,
+                GaugeType.Anger => param.maxAngerGauge,
+                _ => none
+            };
+            
+            return maxValue;
+        }
+
+        public void SetMaxGaugeValue(GaugeType type, float value)
+        {
+            switch(type)
+            {
+                case GaugeType.HP: maxHP = value; break;
+                case GaugeType.Stamina: maxStamina = value; break;
+                case GaugeType.Special: maxSpecialGauge = value; break;
+                case GaugeType.Break: maxBreakGauge = value; break;
+                case GaugeType.Guard: maxGuardGauge = value; break;
+                case GaugeType.Anger: maxAngerGauge = value; break;
+                case GaugeType.None:
+                default:
+                    break;
+            }
+        }
+
         public float GetAilmentResistMult(int ailmentId)
         {
             return ailmentResistMult_Arr[ailmentId];
@@ -233,24 +208,6 @@ namespace MonorisEngine.Core
         // End Of Class
     }
 
-
-    public class StatusShiftCommandBackup
-    {
-        StatusShiftNotify statusShiftNotify;
-        GaugeShiftNotify gaugeShiftNotify;
-
-        public void SetNotify(StatusShiftNotify notify)
-        {
-            statusShiftNotify = notify;
-        }
-        
-        public void SetNotify(GaugeShiftNotify notify)
-        {
-            gaugeShiftNotify = notify;
-        }
-        
-        // End Of Class
-    }
 
 // End Of Name Space
 }

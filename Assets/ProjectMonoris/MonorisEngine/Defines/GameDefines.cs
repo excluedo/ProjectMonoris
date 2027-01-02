@@ -33,21 +33,42 @@ namespace MonorisEngine.Defines
     public enum ReservedAction { None, Attack, Smash, ChargedSmash, Special, Jump, Dodge, Guard, Scope }
 
     // 各種ゲージシフトのイベントハンドラー用
-    public struct GaugeShiftNotify
+    public class GaugeShiftNotify
     {
+        public bool isActive;
         public GaugeType type;
         public float value;
         public GaugeShiftType shiftType;
         public ShiftMode shiftMode;
         public bool isShiftMaxValue; // 最大値をシフト
         public bool canHappyDelete; // シフトにより可能かどうか
+
+        public void Default()
+        {
+            isActive = false;
+            type = GaugeType.None;
+            value = 0f;
+            shiftType = GaugeShiftType.Add;
+            shiftMode = ShiftMode.Shift;
+            isShiftMaxValue = false;
+            canHappyDelete = false;
+        }
     }
 
-    public struct StatusShiftNotify
+    public class StatusShiftNotify
     {
+        public bool isActive;
         public StatusType type;
         public float value;
         public StatusShiftType shiftType;
+
+        public void Default()
+        {
+            isActive = false;
+            type = StatusType.None;
+            value = 0f;
+            shiftType = StatusShiftType.Add;
+        }
     }
 
     public enum GaugeShiftType
@@ -90,6 +111,15 @@ namespace MonorisEngine.Defines
     }
 
 
+    // ステータス後付け計算系イベントハンドラー用
+    public class StatusModifierShiftNotify
+    {
+        public float value;
+        public bool isMultiple;
+    }
+
+
+    
     /// <summary>
     /// Powerd by Dyson.   
     /// [ bool dysonSwitch, Vector3 dysonPivot, float dysonPower, int dysonFrames ]

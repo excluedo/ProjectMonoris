@@ -72,15 +72,18 @@ namespace MonorisEngine.Core
         public BoxCollider2D MyHitBox => Systems.myBeer?.GetMyHitBox;
         public Rigidbody2D MyRb => Systems.myBeer?.GetMyRigidBody;
         public SpriteRenderer MySprite => Systems.myBeer?.GetMySpriteRenderer;
-        public Color MyOriginalColor => Systems.myBeer != null ? Systems.myBeer.GetMyOriginalColor : Color.white;
+        public Color MyOriginalColor => Systems.myBeer?.GetMyOriginalColor ?? Color.white;
         public Transform MyAttackPoint => Systems.myBeer?.GetMyAttackPoint;
         public Transform MyHandPivot => Systems.myBeer?.GetMyHandPivot;
-        public AttackSet MyAttackSet => Systems.myBeer != null ? Systems.myBeer.GetMyAttackSet : new AttackSet();
-
+        public AttackSet MyAttackSet => Systems.myBeer?.GetMyAttackSet ?? new AttackSet();
+        
         // キャラの装備情報取得用
         public RangedWeaponDataSO RWPData => equipCtx.rangedWPBeer.WPData;
         public BulletDataSO BulletData => equipCtx.rangedWPBeer.BulletData;
 
+        // ぜひ簡易取得したい頻繁に利用するアイテムたち
+        public IParameter Parameter => Systems.Parameter;
+        
 
         public void ResetContext()
         {
@@ -93,7 +96,9 @@ namespace MonorisEngine.Core
     {
         public ICharacterMonoBeer myBeer { get; set; } // 自分の親
         public IController Controller { get; set; }
-        public 
+        public IStatusAuthority StatusAuthority { get; set; }
+        public IParameter Parameter { get; set; }
+        public IStatusShifter StatusShifter { get; set; }
         public IBroadcaster Broadcaster { get; set; }
         public ShootingInfo ShootingInfo { get; set; }
         public ITimelineAnalyzer TimelineAnalizer { get; set; }

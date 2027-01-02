@@ -46,7 +46,7 @@ namespace MonorisEngine.MonoBeer
             ctx.equipCtx.rangedWPBeer = this; // いつでも簡単に呼び出せるようにコンテキストに詰める
 
             // コントローラー作成
-            rangedWPCon = new RangedWeaponController(ref ctx, this);
+            rangedWPCon = new GunController(ref ctx, this);
         }
 
 

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AgentSessionsTreeProjectOrder"><![CDATA[{}]]></component>
+  <component name="AgentSessionsTreeProjectOrder">{}</component>
   <component name="AirSandboxBuildReloadHold">{}</component>
-  <component name="AirWorkflowSchedules"><![CDATA[{}]]></component>
+  <component name="AirWorkflowSchedules">{}</component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
@@ -14,16 +14,314 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="8730dcfb-669d-47fe-a937-1d4184a93d34" name="変更" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Camera.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Dodge.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Guard.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Jump.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Refresh.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Scope.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Special.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterParameter.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterStatusAuthority.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/StatusShiftLogic.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ModifierKeyIssuer.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ModifierKeyIssuer.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Gun.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Placement.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Placement/Status.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TestRoom.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.2D Action Test/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/Font/A-OTF-RyuminPr5-ExBold SDF.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/Font/A-OTF-RyuminPr5-ExBold SDF.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/CameraSystem.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Camera/CameraSystem.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/CameraSystem.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Camera/CameraSystem.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/BulletController.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletController.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/CharacterController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/CharacterController.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterController.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/PlacementController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Placement/PlacementController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/PlacementController.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Placement/PlacementController.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/RangedWeaponController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Gun/GunController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/RangedWeaponController.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Gun/GunController.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/StateRegistry.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/StateRegistry.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Controllers/StateRegistry.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/StateRegistry.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BroadcastStation.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BulletContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/BulletContext.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletContext.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterContext.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterContext.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterContext.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterHealthAuthority.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterHealthAuthority.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterParameter.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterStatusAuthority.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterStatusAuthority.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ContextHelper.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/ContextHelper.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ContextHelper.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/ContextHelper.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/Interfaces.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/Interfaces.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ShootingInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/ShootingInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ShootingInfo.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/ShootingInfo.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/AilmentDataSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/AilmentDataSO.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/CharacterStatsSO.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/CharacterStatsSO.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Defines/GameDefines.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Directors/BulletPoolManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletPoolManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Directors/BulletPoolManager.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletPoolManager.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Directors/Tools/BulletAngleTable.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletAngleTable.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Directors/Tools/BulletAngleTable.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletAngleTable.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentConditionEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentConditionEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentConditionEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentConditionEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentEffectExecutor.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentEffectExecutor.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentEffectExecutor.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentEffectExecutor.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AilmentLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/Ailments/AilmentLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/AttackLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/AttackLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/AttackLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/BulletCalculator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletCalculator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/BulletCalculator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Bullet/BulletCalculator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterDirection.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterDirection.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterDirection.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/CharacterDirection.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterHealth.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/CharacterHealth.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/CharacterHealth.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/DamageResolver.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DamageResolver.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/DamageResolver.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DodgeLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Dodge/DodgeLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/DodgeLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Dodge/DodgeLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Idle.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Idle.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Idle.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Idle.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Linear.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Linear.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Linear.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Linear.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Patrol.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Patrol.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Patrol.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Patrol.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Random.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Random.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Random.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Random.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_ReturnHome.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_ReturnHome.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_ReturnHome.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_ReturnHome.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Sentry.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Sentry.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Sentry.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Sentry.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Sleep.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Sleep.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/AI_Ambient_Sleep.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/AI_Ambient_Sleep.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/EnemyAI_AmbientAction.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/EnemyAI_AmbientAction.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Ambient/EnemyAI_AmbientAction.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Ambient/EnemyAI_AmbientAction.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/CombatDecision.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/CombatDecision.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/CombatDecision.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/CombatDecision.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/BlessedRankEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/BlessedRankEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/BlessedRankEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/BlessedRankEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/BraveEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/BraveEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/BraveEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/BraveEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/CalmEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/CalmEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/CalmEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/CalmEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/DecisiveEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/DecisiveEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/DecisiveEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/DecisiveEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/EnergishEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/EnergishEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/EnergishEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/EnergishEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/IndependentEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/IndependentEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/IndependentEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/IndependentEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/LogicistEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/OpportunistEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/OpportunistEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/OpportunistEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/OpportunistEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/PersistentEvaluator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/PersistentEvaluator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Evaluator/PersistentEvaluator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Evaluator/PersistentEvaluator.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/AdoringFollow.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/AdoringFollow.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/AdoringFollow.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/AdoringFollow.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/AlertOthers.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/AlertOthers.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/AlertOthers.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/AlertOthers.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Chase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Chase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Chase.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Chase.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/CircleOrbit.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/CircleOrbit.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/CircleOrbit.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/CircleOrbit.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/DashChase.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/DashChase.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/DashChase.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/DashChase.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/EscapeToHighGround.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/EscapeToHighGround.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/EscapeToHighGround.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/EscapeToHighGround.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Flee.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Flee.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Flee.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Flee.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Intimidate.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Intimidate.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/Intimidate.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/Intimidate.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/KeepDistance.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/KeepDistance.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/KeepDistance.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/KeepDistance.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/PlayDead.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/PlayDead.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/PlayDead.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/PlayDead.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/RocketRam.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/RocketRam.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/RocketRam.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/RocketRam.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/TrapPlacement.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/TrapPlacement.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Founded/TrapPlacement.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Founded/TrapPlacement.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/FoundedDecision.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/FoundedDecision.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/FoundedDecision.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/FoundedDecision.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Idling.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Idling.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Idling/IdlingLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Idling/IdlingLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Decision/Idling/IdlingLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Decision/Idling/IdlingLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_BrakingOnCliff.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_BrakingOnCliff.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_BrakingOnCliff.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_BrakingOnCliff.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_GroundChecker.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_GroundChecker.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_GroundChecker.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_GroundChecker.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_IsActionTransitionLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_IsActionTransitionLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/EnemyAI_IsActionTransitionLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/EnemyAI_IsActionTransitionLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Searching.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Searching.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Searching/EnemyAI_SearchingLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Searching/EnemyAI_SearchingLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/EnemyAI/Searching/EnemyAI_SearchingLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/AI/EnemyAI/Searching/EnemyAI_SearchingLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GizmoDrawer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/GizmoDrawer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GizmoDrawer.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/GizmoDrawer.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GroundAABBRuler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Physics/GroundAABBRuler.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GroundAABBRuler.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Physics/GroundAABBRuler.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GuardLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Guard/GuardLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/GuardLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Guard/GuardLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleAttackLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/HandleAttackLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleAttackLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/HandleAttackLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/HandleHitReaction.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/HandleHitReaction.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Attack/HandleHitReaction.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/JumpLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Jump/JumpLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/JumpLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Jump/JumpLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/RefreshLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Refresh/RefreshLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/RefreshLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Refresh/RefreshLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/ScopeLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Scope/ScopeLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/ScopeLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Scope/ScopeLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/ShootingLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Scope/ShootingLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/ShootingLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Scope/ShootingLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/SpecialAttackStartLogic.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Special/SpecialAttackStartLogic.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/SpecialAttackStartLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Actions/Special/SpecialAttackStartLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/StatusShiftLogic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/StatusShiftLogic.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/Status/StatusShiftLogic.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/TryBufferInput.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/TryBufferInput.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/TryBufferInput.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/TryBufferInput.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/MonoBeer/CharacterMonoBeer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/MonoBeer/CharacterMonoBeer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/MonoBeer/RangedWeaponMonoBeer.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/MonoBeer/RangedWeaponMonoBeer.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/AssamState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/AssamState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/AssamState.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/AssamState.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/ActionState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/ActionState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/ActionState.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/ActionState.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_ComboReception.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_ComboReception.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_ComboReception.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_ComboReception.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_FollowThrough.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_FollowThrough.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_FollowThrough.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_FollowThrough.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_Startup.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_Startup.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_Startup.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_Startup.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_WindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_WindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attack_WindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attack_WindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attacking.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attacking.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Attacking.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Attacking.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Smash_Misfire.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Smash_Misfire.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Smash_Misfire.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Smash_Misfire.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Smash_Startup.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Smash_Startup.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Smash_Startup.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Smash_Startup.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Special_Startup.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Special_Startup.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Attack/Special_Startup.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Attack/Special_Startup.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Dodge.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Dodge.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Dodge/Dodge_WindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Dodge/Dodge_WindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Dodge/Dodge_WindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Dodge/Dodge_WindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Dodge/Dodging.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Dodge/Dodging.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Dodge/Dodging.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Dodge/Dodging.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Guard.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Guard.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Guard/GuardWindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Guard/GuardWindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Guard/GuardWindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Guard/GuardWindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Guard/Guarding.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Guard/Guarding.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Guard/Guarding.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Guard/Guarding.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Jump.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Jump.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Jump/Jump_Rising.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Jump/Jump_Rising.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Jump/Jump_Rising.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Jump/Jump_Rising.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPRecoil.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPRecoil.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPRecoil.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPRecoil.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPScoping.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPScoping.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPScoping.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPScoping.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPSetup.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPSetup.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPSetup.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPSetup.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPWindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPWindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Ranged/RangedWPWindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Ranged/RangedWPWindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Refresh.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Refresh.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Refresh/RefreshWindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Refresh/RefreshWindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Refresh/RefreshWindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Refresh/RefreshWindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Refresh/Refreshing.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Refresh/Refreshing.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Actions/Refresh/Refreshing.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Actions/Refresh/Refreshing.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/Falling.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/Falling.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/Falling.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/Falling.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/KnockFalling.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/KnockFalling.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/KnockFalling.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/KnockFalling.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/KnockUpping.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/KnockUpping.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/KnockUpping.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/KnockUpping.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/NearGround.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/NearGround.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/NearGround.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/NearGround.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/Rising.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/Rising.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirStates/Rising.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirStates/Rising.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirborneState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirborneState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Airborne/AirborneState.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Airborne/AirborneState.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/BaseState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/BaseState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/BaseState.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/BaseState.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/AilmentWindDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/AilmentWindDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/AilmentWindDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/AilmentWindDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Bounding.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Bounding.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Bounding.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Bounding.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/HitStopping.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/HitStopping.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/HitStopping.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/HitStopping.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Knockbacking.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Knockbacking.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Knockbacking.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Knockbacking.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/LeanBacking.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/LeanBacking.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/LeanBacking.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/LeanBacking.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Stunning.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Stunning.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Damaging/Stunning.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Damaging/Stunning.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/EnemyState.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/EnemyState.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/EnemyState/FoundTarget.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/EnemyState/FoundTarget.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/EnemyState/FoundTarget.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/EnemyState/FoundTarget.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/EnemyState/PhaseTransition.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/EnemyState/PhaseTransition.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/EnemyState/PhaseTransition.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/EnemyState/PhaseTransition.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/GroundedState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/GroundedState.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/GroundedState.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/GroundedState.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/Idle.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/Idle.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/Idle.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/Idle.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/KnockDown.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/KnockDown.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/KnockDown.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/KnockDown.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/Landing.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/Landing.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/Landing.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/Landing.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/SlopeSlipping.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/SlopeSlipping.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/SlopeSlipping.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/SlopeSlipping.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/StandingUp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/StandingUp.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/IdleState/StandingUp.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/IdleState/StandingUp.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/DashTurning.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/DashTurning.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/DashTurning.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/DashTurning.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Dashing.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Dashing.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Dashing.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Dashing.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Frictioning.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Frictioning.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Frictioning.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Frictioning.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Moving.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Moving.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Moving.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Moving.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Turning.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Turning.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Grounded/MoveState/Turning.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Grounded/MoveState/Turning.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Transition.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Transition.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Transition/AngerMax.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Transition/AngerMax.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Transition/AngerMax.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Transition/AngerMax.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Transition/BrakeTransition.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Transition/BrakeTransition.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/States/Base/Transition/BrakeTransition.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Character/States/Base/Transition/BrakeTransition.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/DebugDisplay.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/DebugDisplay.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/DebugDisplay.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/DebugDisplay.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TestCharacterSelectorUI.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TestRoom/TestCharacterSelectorUI.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TestCharacterSelectorUI.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TestRoom/TestCharacterSelectorUI.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TimelineGhostActionSimulator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/TimelineGhostActionSimulator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/UI/TimelineGhostActionSimulator.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/DebugTools/TimelineGhostActionSimulator.cs.meta" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -34,66 +332,68 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/CharacterParameter.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Core/ModifierKeyIssuer.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/ProjectMonoris/MonorisEngine/Logic/StatusShiftLogic.cs" root0="FORCE_HIGHLIGHTING" />
   </component>
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="4.841240670916901E-82" />
-      <entry key="S2" value="2.3337079090341482E-20" />
-      <entry key="S5" value="6.924062434869685E-8" />
-      <entry key="S10" value="0.0010656083860954295" />
-      <entry key="S30" value="0.74705770137942" />
-      <entry key="S60" value="4.511978105388825" />
-      <entry key="M2" value="12.737579063257828" />
-      <entry key="M5" value="31.71199527738201" />
-      <entry key="M10" value="53.710322866340505" />
-      <entry key="M15" value="71.5087852418335" />
-      <entry key="M30" value="129.18097914328925" />
-      <entry key="H1" value="249.69272928606938" />
-      <entry key="H2" value="439.1822356493243" />
-      <entry key="H4" value="668.7028318306836" />
-      <entry key="D1" value="1092.2091770642762" />
-      <entry key="W1" value="1210.3304809780727" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000006658406126" />
+      <entry key="S2" value="1.1251631949234129" />
+      <entry key="S5" value="2.580331882452697" />
+      <entry key="S10" value="4.74917739722177" />
+      <entry key="S30" value="7.712220208515853" />
+      <entry key="S60" value="8.796553249591312" />
+      <entry key="M2" value="10.319647674746609" />
+      <entry key="M5" value="23.638153689625657" />
+      <entry key="M10" value="48.69876128312589" />
+      <entry key="M15" value="65.43851974478882" />
+      <entry key="M30" value="89.97699774976503" />
+      <entry key="H1" value="111.41988373292321" />
+      <entry key="H2" value="183.68069532701995" />
+      <entry key="H4" value="418.3653604381907" />
+      <entry key="D1" value="1909.211704804891" />
+      <entry key="W1" value="2858.929820170466" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0004937266700429" />
-      <entry key="S2" value="1.1530316505039064" />
-      <entry key="S5" value="1.6603083200640874" />
-      <entry key="S10" value="2.4851497427030225" />
-      <entry key="S30" value="4.20293408962747" />
-      <entry key="S60" value="5.5213857819141765" />
-      <entry key="M2" value="8.55486878193054" />
-      <entry key="M5" value="17.41409622110771" />
-      <entry key="M10" value="27.033921671017726" />
-      <entry key="M15" value="35.21082807937474" />
-      <entry key="M30" value="64.34439284484338" />
-      <entry key="H1" value="123.84905848944145" />
-      <entry key="H2" value="203.65985146131706" />
-      <entry key="H4" value="278.0005098487629" />
-      <entry key="D1" value="377.355908091765" />
-      <entry key="W1" value="400.0087882769722" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.156E-321" />
+      <entry key="S2" value="9.633690275699125E-81" />
+      <entry key="S5" value="2.0718187873963991E-32" />
+      <entry key="S10" value="3.7260554347227636E-16" />
+      <entry key="S30" value="4.3540390912923274E-5" />
+      <entry key="S60" value="0.03327755222687076" />
+      <entry key="M2" value="1.1922411181502532" />
+      <entry key="M5" value="13.637002299787023" />
+      <entry key="M10" value="33.37924451148681" />
+      <entry key="M15" value="45.48775041760134" />
+      <entry key="M30" value="62.36366248533394" />
+      <entry key="H1" value="74.21725139010951" />
+      <entry key="H2" value="95.32692071044293" />
+      <entry key="H4" value="170.35110669122548" />
+      <entry key="D1" value="747.5853369935636" />
+      <entry key="W1" value="1108.2700919737133" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.027584468634082968" />
-      <entry key="MS500" value="0.48792943203261174" />
-      <entry key="S2" value="0.9645620036466912" />
-      <entry key="S5" value="1.5389168133246183" />
-      <entry key="S10" value="2.3756264257144832" />
-      <entry key="S30" value="4.864083966964274" />
-      <entry key="S60" value="9.968172163455806" />
-      <entry key="M2" value="21.228765096484487" />
-      <entry key="M5" value="49.055687409257914" />
-      <entry key="M10" value="80.68117647313174" />
-      <entry key="M15" value="106.6597977675123" />
-      <entry key="M30" value="193.46027109436375" />
-      <entry key="H1" value="373.4701718361944" />
-      <entry key="H2" value="642.7780122774519" />
-      <entry key="H4" value="946.65707553553" />
-      <entry key="D1" value="1469.5538042887372" />
-      <entry key="W1" value="1610.3375292331848" />
+      <entry key="MS100" value="7.410857448700231E-5" />
+      <entry key="MS500" value="0.1492710502608532" />
+      <entry key="S2" value="0.745003767004181" />
+      <entry key="S5" value="2.3948894911570258" />
+      <entry key="S10" value="4.642115636363895" />
+      <entry key="S30" value="7.670495718891482" />
+      <entry key="S60" value="8.807368585725627" />
+      <entry key="M2" value="11.49222569464522" />
+      <entry key="M5" value="37.23350236941024" />
+      <entry key="M10" value="82.02993690207674" />
+      <entry key="M15" value="110.88280969343622" />
+      <entry key="M30" value="152.31080833434325" />
+      <entry key="H1" value="185.61896791484932" />
+      <entry key="H2" value="278.99324391960306" />
+      <entry key="H4" value="588.6978182669592" />
+      <entry key="D1" value="2656.7780837639834" />
+      <entry key="W1" value="3967.195737114341" />
     </decayedShown>
   </component>
   <component name="PerforceDirect.Settings">
@@ -125,7 +425,7 @@
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "rider.solution.caches.last.open.build": "RD-263.9005.134",
-    "rider.solution.caches.last.open.time": "1798673808733",
+    "rider.solution.caches.last.open.time": "1798848868359",
     "settings.editor.selected.configurable": "com.intellij.air.settings.commitMessage"
   }
 }]]></component>
@@ -196,7 +496,8 @@
     <MESSAGE value="Initial commit: remove Credentials.json" />
     <MESSAGE value="Refactor gauge and status shift notifications&#10;&#10;Rename the hit-reaction field, add character authority skeletons, and update Rider settings." />
     <MESSAGE value="ゲージ・ステータスシフト通知を再構成&#10;&#10;通知用デリゲートとシフト種別を拡張し、ヒットリアクション参照を更新。キャラクターの体力・状態権限クラスとRider設定を追加。" />
-    <option name="LAST_COMMIT_MESSAGE" value="ゲージ・ステータスシフト通知を再構成&#10;&#10;通知用デリゲートとシフト種別を拡張し、ヒットリアクション参照を更新。キャラクターの体力・状態権限クラスとRider設定を追加。" />
+    <MESSAGE value="ゲージ・ステータス通知と管理基盤を整備&#10;&#10;通知イベントとシフト種別を拡張し、キャラクターの状態値・ゲージ・状態異常耐性を管理する基盤を追加。削除時のダメージ購読解除を行い、関連するRider設定とフォントアセットも更新。" />
+    <option name="LAST_COMMIT_MESSAGE" value="ゲージ・ステータス通知と管理基盤を整備&#10;&#10;通知イベントとシフト種別を拡張し、キャラクターの状態値・ゲージ・状態異常耐性を管理する基盤を追加。削除時のダメージ購読解除を行い、関連するRider設定とフォントアセットも更新。" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

@@ -93,14 +93,22 @@ namespace MonorisEngine.Core
     }
 
 
-    public interface IStatus
+    public interface IStatusAuthority
     {
+        
+    }
+
+    public interface IParameter
+    {
+        public void ResetAllStatusAndGauge(ref CharacterContext ctx);
         public void ResetStatus(StatusType type);
         public void ResetMaxGauge(GaugeType type);
         public int GetStatus(StatusType type);
         public float GetGauge(GaugeType type);
         public void SetStatus(StatusType type, int value);
         public void SetGauge(GaugeType type, float value);
+        public float GetMaxGaugeValue(GaugeType type);
+        public void SetMaxGaugeValue(GaugeType type, float value);
         public float GetAilmentResistMult(int ailmentId);
         public void SetAilmentResistMult(int ailmentId, float value);
 
@@ -108,9 +116,15 @@ namespace MonorisEngine.Core
 
     public interface IStatusShifter
     {
-        public void StatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify);
-        public void GaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify);
-        public void RebuildStatusShift(ref CharacterContext ctx);
+        // public void StatusShift(ref CharacterContext ctx, StatusShiftNotify notify, int key);
+        // public void GaugeShift(ref CharacterContext ctx, GaugeShiftNotify notify, int key);
+        // public void AilmentResistMultShift(
+        //     ref CharacterContext ctx, StatusShiftNotify notify, int ailmentId, int key);
+        // public void DamageTakenShift(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        // public void DamageDealtShift(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        // public void GravityModifierShift(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        // public void MoveSpeedModifierShift(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        // public void StatusShiftFinalize(ref CharacterContext ctx, int key);
     }
 
     public interface IBroadcaster
@@ -123,8 +137,18 @@ namespace MonorisEngine.Core
         event AilmentClearedHandler OnAilmentCleared;
         event GaugeShiftHandler OnGaugeShift;
         event StatusShiftHandler OnStatusShift;
+        public event  AilmentResistMultHandler OnAilmentResistMultShift;
+        event StatusShiftFinalizeHandler OnStatusShiftFinalized;
+        event AilmentResistMultFinalizedHandler OnAilmentResistMultFinalized;
+        event DamageTakenHandler  OnDamageTaken;
+        event DamageDealtHandler OnDamageDealt;
+        event GravityModifierHandler OnGravityModifier;
+        event MoveSpeedModifierHandler OnMoveSpeedModifier;
+        event DesableActionHandler OnDisableAction;
+        event DelayApplyHandler OnDelayApply;
 
-        event DestroyHandler OnHappyDelete;
+
+        event HappyDeleteHandler OnHappyDelete;
 
         public void BroadcastStateChange(ref CharacterContext ctx, StateType state);
         public void BroadcastActionEnter(ref CharacterContext ctx, ActionType action);
@@ -132,20 +156,33 @@ namespace MonorisEngine.Core
         public void BroadcastDamageNotification(ref CharacterContext ctx, ref DamagedNotification notify);
         public void BroadcastAilmentInflicted(ref CharacterContext ctx, int id);
         public void BroadcastAilmentCleared(ref CharacterContext ctx, int id);
-        public void BroadcastDestroyed(ref CharacterContext ctx);
-        public void BroadcastGaugeShift(ref CharacterContext ctx, ref GaugeShiftNotify notify);
-        public void BroadcastStatusShift(ref CharacterContext ctx, ref StatusShiftNotify notify);
+        public void BroadcastGaugeShift(ref CharacterContext ctx, GaugeShiftNotify notify, int key);
+        public void BroadcastStatusShift(ref CharacterContext ctx, StatusShiftNotify notify, int key);
+        public void BroadcastAilmentResistMult(
+            ref CharacterContext ctx, StatusShiftNotify notify, int ailmentId, int key);
+        public void BroadcastStatusShiftFinalize(ref CharacterContext ctx, int key);
+        public void BroadcastAilmentResistMultFinalized(ref CharacterContext ctx, int ailmentId, int key);
+        public void BroadcastDamageTakenNotify(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        public void BroadcastDamageDealtNotify(ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        public void BroadcastGravityModifierNotify(
+            ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        public void BroadcastMoveSpeedModifierNotify(
+            ref CharacterContext ctx, StatusModifierShiftNotify notify, int key);
+        public void BroadcastDisableAction(ActionType type, int key);
+        public void BroadcastDelayApply(DelayAppliedActionType type, float perFrame, int key);
+        
+        public void BroadcastHappyDelete(ref CharacterContext ctx);
     }
-}
 
 
-public interface IEquipmentModule
+
+    public interface IEquipmentModule
     {
         public void Setup(ref CharacterContext ctx);
     }
 
 
-   public interface IRangedWeaponController
+    public interface IRangedWeaponController
     {
 
     }
@@ -194,7 +231,7 @@ public interface IEquipmentModule
 
     public interface IAilmentExecutor
     {
-        public void Execute(ref CharacterContext ctx, AilmentEffectSet setting);
+        public int Execute(ref CharacterContext ctx, AilmentEffectSet setting, int id, int modifierKey);
     }
 
 

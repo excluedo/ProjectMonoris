@@ -26,7 +26,6 @@ namespace MonorisEngine.Defines
         // 状態異常耐性
         public float[] ailmentResistMult_Arr;
         [Range(0, 100)] public float stunResistMult; // スタン耐性値（100で完全耐性）
-        [Range(0, 100)] public float stunResistMult; // スタン耐性値（100で完全耐性）
         [Range(0, 100)] public float dizzyResistMult; // ぴより耐性値（100で完全耐性）
         [Range(0, 100)] public float sleepResistMult; // 眠り耐性値（100で完全耐性）
         [Range(0, 100)] public float paralyzeResistMult; // 麻痺性値（100で完全耐性）

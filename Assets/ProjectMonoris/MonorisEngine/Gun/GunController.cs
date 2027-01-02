@@ -5,12 +5,12 @@ using MonorisEngine.Defines;
 
 namespace MonorisEngine.Controllers
 {
-    public class RangedWeaponController : IRangedWeaponController
+    public class GunController : IRangedWeaponController
     {
         readonly IRangedWeaponMonoBeer myBeer;
 
         // コンストラクタ
-        public RangedWeaponController(ref CharacterContext ctx, IRangedWeaponMonoBeer beer)
+        public GunController(ref CharacterContext ctx, IRangedWeaponMonoBeer beer)
         {
             myBeer = beer;
             ctx.equipCtx.rangedWPCon = this; // いつでも簡単に呼び出せるようにコンテキストに詰める

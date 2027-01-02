@@ -323,7 +323,7 @@ namespace MonorisEngine.MonoBeer
         public void HappyDelete()
         {
             GameDirector.Instance.UnregisterCharacter(myLayer, this);
-            ctx.Systems.Broadcaster.BroadcastDestroyed(ref ctx);
+            ctx.Systems.Broadcaster.BroadcastHappyDelete(ref ctx);
             Destroy(gameObject);
         }
 

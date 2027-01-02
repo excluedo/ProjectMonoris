@@ -11,11 +11,10 @@ namespace MonorisEngine.Logic
 {
     public class AilmentLogic : IAilment
     {
-
-        IAilmentEvaluator evaluator; // 条件評価クラス
-        IAilmentExecutor executor; // 執行クラス
-        List<AilmentIdCounterSet> ailmentSlotPool = new();
-        Dictionary<int, AilmentSetList> ailmentIdToSetListDict = new();
+        readonly IAilmentEvaluator evaluator; // 条件評価クラス
+        readonly IAilmentExecutor executor; // 執行クラス
+        readonly List<AilmentIdCounterSet> ailmentSlotPool = new();
+        readonly Dictionary<int, AilmentSetList> ailmentIdToSetListDict = new();
         bool isTakeDamageFrame;
         bool isGrounded;
         public bool IsTakeDamageFrame => isTakeDamageFrame;
@@ -290,8 +289,9 @@ namespace MonorisEngine.Logic
                         // ＊＊執行処理
                         foreach (var effectSetting in setting.effectSettingList)
                         {
-                            executor.Execute(ref ctx, effectSetting);
-
+                            int modifierKey 
+                                = executor.Execute(ref ctx, effectSetting, set.ailmentId, set.ailmentModifierKey);
+                            set.ailmentModifierKey = modifierKey;
                         }
 
                      
@@ -325,6 +325,7 @@ namespace MonorisEngine.Logic
     {
         public bool isActive;
         public int ailmentId;
+        public int ailmentModifierKey;
         public int extendCount;
         public float moveDistance;
         public Vector2 previousPosition;
@@ -334,6 +335,7 @@ namespace MonorisEngine.Logic
         {
             isActive = false;
             ailmentId = 0;
+            ailmentModifierKey = 0;
             extendCount = 0;
             foreach (var counter in actionToCounterDict.Values)
             {

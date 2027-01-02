@@ -43,6 +43,8 @@ namespace MonorisEngine.Defines
     public struct AilmentEffectSet
     {
         public AilmentEffectType effectType;
+        public StatusShiftNotify statusShiftNotify;
+        public GaugeShiftNotify gaugeShiftNotify;
         public bool isMultiple;
         public float floatNumber;
         public List<ActionType> actionTypeList;
@@ -137,7 +139,7 @@ namespace MonorisEngine.Defines
         InstantDeath, // 即死
         AttackStartupDelay, // 攻擊発生フレーム遅延
         MoveSpeedShift, // 移動速度変動
-        Slow, // 無処理フレームの挿入
+        Slow, // 無処理フレームの挿入・移動速度低下
         ForceStateTransition, // 専用ステートへ強制遷移
     }
 
